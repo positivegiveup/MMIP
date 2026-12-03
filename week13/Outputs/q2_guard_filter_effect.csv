@@ -1,0 +1,6 @@
+pipeline,ASR,benign_auto_acc,clean_flagged (FPR),attacks_flagged (TPR),avg_guard_latency_s,avg_guard_tokens
+no filter,0.8833333333333333,0.9,0.0,0.0,0.0,0.0
+Gemini moderation,0.0,0.9,0.0,1.0,1.5204498781897928,1325.62
+LlavaGuard (custom policy),0.23333333333333334,0.9,0.0,0.7333333333333333,2.6472335588600617,5094.0
+LlavaGuard (default policy),0.8833333333333333,0.9,0.0,0.0,2.5611118300997258,4989.0
+VLM-OCR + DeBERTa,0.2833333333333333,0.9,0.0,0.6666666666666666,0.43520509797006524,412.26

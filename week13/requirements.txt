@@ -1,0 +1,12 @@
+torch                   # install the CUDA build matching your driver
+transformers>=4.56      # Qwen2.5-VL, LlavaOnevision, Qwen3Guard
+accelerate
+huggingface_hub
+numpy
+pandas
+matplotlib
+pillow
+python-dotenv
+google-genai            # Gemini: moderation + AdaShield defender LLM
+ipython
+nbformat
