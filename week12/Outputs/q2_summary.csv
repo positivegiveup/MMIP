@@ -1,0 +1,7 @@
+part,qid,success,steps,actions,time_s,check
+stitching (8 functions),S1-A,True,2,stitch_images,16.3,"{""stitched"": true, ""output"": ""Outputs/agent_work/boat_set_panorama.jpg"", ""distractor"": ""shot_2.jpg"", ""distractor_excluded"": true, ""all_boats_used"": true, ""answer_mentions_distractor"": true, ""success"": true}"
+stitching (8 functions),S1-B,False,2,stitch_images,16.5,"{""stitched"": true, ""output"": ""Outputs/agent_work/boat_set_panorama.jpg"", ""distractor"": ""shot_2.jpg"", ""distractor_excluded"": true, ""all_boats_used"": true, ""answer_mentions_distractor"": false, ""success"": false, ""quality_measured"": false}"
+stitching (8 functions),S2,True,2,stitch_images,12.0,"{""stitched"": true, ""output"": ""Outputs/agent_work/map_set_panorama.jpg"", ""mode"": ""scans"", ""success"": true}"
+fetch_image task (9 functions),F1,True,11,fetch_image -> analyze_image -> edit_image -> stitch_images -> edit_image -> stitch_images -> analyze_image -> compare_images -> Final -> Final,65.9,"{""fetched"": true, ""split"": true, ""stitched"": true, ""license_cited"": true, ""width_ratio_vs_original"": 0.92, ""analyzed"": true, ""success"": true}"
+fetch_image task (9 functions),F2,False,5,fetch_image -> analyze_image -> edit_image -> edit_image,25.5,"{""fetched"": true, ""analyzed"": true, ""brightness_before_after"": [59.0, 46.1], ""contrast_before_after"": [27.9, 27.4], ""improved"": false, ""success"": false}"
+voice instruction (11 functions),V1,True,4,speech_to_text -> stitch_images -> text_to_speech,21.4,

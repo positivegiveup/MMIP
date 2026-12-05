@@ -1,0 +1,7 @@
+part,brain,qid,skill,skill_used,steps,actions,time_s,success,skills_run,functions,n_write_code,n_code_success,validation
+skill test,Qwen2.5-VL-7B-Instruct,K1,panorama-stitching,True,3,load_skill -> run_skill_script,21.0,,,,,,
+skill test,Qwen2.5-VL-7B-Instruct,K2,photo-enhancement,True,3,load_skill -> run_skill_script,23.1,,,,,,
+image task,Qwen2.5-VL-7B-Instruct,T1,,,11,,104.2,False,['panorama-stitching'],[],6.0,0.0,missing output
+image task,Qwen2.5-VL-7B-Instruct,T2,,,6,,50.7,False,['photo-enhancement'],['fetch_image'],2.0,1.0,colour_diff=0.0 median_gray=0
+image task,Qwen3-VL-8B-Instruct,T1,,,10,,110.9,False,"['panorama-stitching', 'photo-enhancement']",['none'],1.0,1.0,square=True black=0.55 ring_filled=0.58
+image task,Qwen3-VL-8B-Instruct,T2,,,5,,51.2,False,['photo-enhancement'],['fetch_image'],1.0,1.0,colour_diff=0.0 median_gray=0

@@ -1,0 +1,22 @@
+{
+ "T1_jpy": 146304.54,
+ "T1_weather": {
+  "city": "東京",
+  "country": "日本",
+  "date": "2026-12-04",
+  "weather": "晴朗",
+  "temp_max_c": 14.2,
+  "temp_min_c": 8.7,
+  "precip_probability_pct": 0,
+  "precip_mm": 0.0,
+  "source": "open-meteo.com"
+ },
+ "T2_diff": 8.0,
+ "T2_call_hour": 13,
+ "T3_heights": {
+  "skytree": 634,
+  "taipei101": 508
+ },
+ "T3_diff": 126,
+ "T3_ratio": 1.248
+}

@@ -1,0 +1,7 @@
+model,style,success_rate,tool_ok,answer_ok,avg_steps,avg_actions,format_errors,tool_errors,avg_time_s,avg_prompt_tokens,avg_completion_tokens,n,technique
+Qwen2.5-7B-Instruct,zero_shot,0.5,1.0,0.5,4.167,2.833,2,0,15.049,5543.167,316.667,6,Zero-shot ReAct
+Qwen2.5-7B-Instruct,few_shot,0.333,0.667,0.5,3.333,2.333,0,0,12.034,5306.167,235.5,6,Few-shot ReAct
+Qwen2.5-7B-Instruct,plan_reflect,0.667,0.667,0.833,3.833,2.5,2,0,16.061,5501.667,359.0,6,Plan + Reflect ReAct
+Qwen3-VL-8B-Instruct,zero_shot,0.833,0.833,1.0,3.667,2.667,0,0,14.112,4874.833,307.667,6,Zero-shot ReAct
+Qwen3-VL-8B-Instruct,few_shot,0.833,0.833,1.0,3.667,2.667,0,0,13.739,6217.0,277.5,6,Few-shot ReAct
+Qwen3-VL-8B-Instruct,plan_reflect,1.0,1.0,1.0,4.0,3.0,0,1,18.01,6092.667,431.333,6,Plan + Reflect ReAct
